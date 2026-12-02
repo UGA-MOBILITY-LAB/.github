@@ -238,6 +238,7 @@ export const publications = [
 export const news = [
   {
     id: 'lowp-urbanstate-spotlight',
+    home: false,
     papers: ['lowp'],
     year: 2026,
     dateLabel: 'Dec 2, 2026',
