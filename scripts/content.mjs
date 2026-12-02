@@ -42,7 +42,7 @@ export const publications = [
     year: 2027,
     venue: 'IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), UrbanState Workshop',
     venueShort: 'WACVW',
-    status: 'Accepted',
+    status: 'Spotlight Presentation',
     links: [],
   },
   {
@@ -236,6 +236,17 @@ export const publications = [
 // when that differs (a paper accepted in 2026 for a 2027 conference), so it lands in the right year in review.
 // Both link the story to the research page (and to the papers' own pages).
 export const news = [
+  {
+    id: 'lowp-urbanstate-spotlight',
+    papers: ['lowp'],
+    year: 2026,
+    dateLabel: 'Dec 2, 2026',
+    sortDate: '2026-12-02',
+    dateKind: 'Conference presentation',
+    title: 'LOWP selected for a spotlight presentation at the WACV 2027 UrbanState Workshop',
+    text: 'The UrbanState Workshop selected LOWP as one of two spotlight papers. Haohua Que will present the work on January 5, 2027.',
+    links: [{ label: 'Google Scholar record', url: 'https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EWgqpTgAAAAJ&citation_for_view=EWgqpTgAAAAJ:IWHjjKOFINEC' }],
+  },
   {
     id: 'hawkinsville-loop-2026',
     threads: ['rural-roads'],
