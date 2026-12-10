@@ -722,6 +722,15 @@ export const alumni = [
 // Field-test videos hosted with the site in docs/assets (H.264 1080p, under GitHub's 100 MB file limit).
 // Shown on the Data & Demos page (newest first) and in their news stories; Hawkinsville also on the TRAVELS page.
 export const fieldVideos = {
+  ravOverview: {
+    src: 'assets/travels-rav-overview.mp4',
+    poster: 'assets/travels-rav-overview-poster.jpg',
+    width: 1920,
+    height: 1080,
+    duration: '2:47',
+    title: 'Rural autonomous vehicles at UGA: literature review, HD map, validation and field demos (TRAVELS)',
+    caption: 'The rural AV evidence hub, the Hawkinsville HD map, eight validation runs in a CARLA digital twin (all reach the goal with zero collisions), the V2X traffic-light test at the E23 site and the Hawkinsville hospital round trip, sped up 4× to 30×. Original music. Map data © OpenStreetMap contributors; satellite imagery: USGS.',
+  },
   hawkinsvilleSunny: {
     src: 'assets/hawkinsville-sunny-3x.mp4',
     poster: 'assets/hawkinsville-sunny-poster.jpg',
