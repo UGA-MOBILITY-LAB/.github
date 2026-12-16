@@ -176,7 +176,7 @@ const formerMembers = /<section class="alumni-section" id="former-members">(.*?)
 for (const member of alumni) check(formerMembers.includes(`<h3>${escape(member.name)}</h3>`), `Former member missing: ${member.name}`);
 const currentTeam = /<div class="people-grid">(.*?)<\/section>/s.exec(team)?.[1] || '';
 check(team.includes('<h2>Handong Yao'), 'Principal investigator missing');
-for (const name of ['Tianle Zhu', 'Haohua Que', 'Qianyi Wu']) {
+for (const name of ['Tianle Zhu', 'Haohua Que', 'Qianyi Wu', 'Sainagapraneel Surath']) {
   check(currentTeam.includes(`<h3>${name}</h3>`), `Research assistant missing: ${name}`);
 }
 for (const group of undergraduateTeams) {

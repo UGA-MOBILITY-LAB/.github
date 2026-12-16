@@ -50,6 +50,7 @@ CROPS = [("assets/drivedegrade-overview.png", "drivedegrade-detail", (0, 0, 2275
 PORTRAITS = [
     ("Tianle.jpg", "Tianle-portrait", (366, 1187, 1876, 3074), (480, 960)),
     ("qianyi.jpg", "qianyi-portrait", (206, 133, 938, 1048), (480,)),
+    ("assets/sainagapraneel-surath.jpg", "sainagapraneel-surath-portrait", (150, 0, 630, 599), (480,)),
 ]
 # The GA-72 experiment route, redrawn in UGA red on a grey basemap. Map data © OpenStreetMap contributors.
 ROUTE_MAP = ("assets/ev-car-following-route.png", "ev-car-following-route-red", (500, 478), (640, 960, 1280))

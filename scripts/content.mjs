@@ -707,7 +707,7 @@ export const undergraduateTeams = [
     period: 'Fall 2026',
     members: [
       { name: 'Disha Rachur', program: 'Computer Science Engineering' },
-      { name: 'Sainagapraneel Surath', program: 'Computer Science Engineering' },
+      { name: 'Sainagapraneel Surath', program: 'Computer Systems Engineering' },
     ],
   },
 ];
