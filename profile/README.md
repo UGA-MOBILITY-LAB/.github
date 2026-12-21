@@ -7,7 +7,7 @@
   
   **University of Georgia | College of Engineering**
 
-  [![Website](https://img.shields.io/badge/Website-UGA_Engineering-red?style=flat-square&logo=google-chrome)](https://engineering.uga.edu/)
+  [![Website](https://img.shields.io/badge/Website-UGA_Engineering-red?style=flat-square&logo=google-chrome)](https://uga-mobility-lab.github.io/.github/index.html/)
   [![Location](https://img.shields.io/badge/Location-Athens,_GA-blue?style=flat-square&logo=google-maps)](https://www.google.com/maps/place/University+of+Georgia)
 
 </div>
